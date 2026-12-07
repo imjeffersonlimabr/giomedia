@@ -2,6 +2,52 @@
  "date": "2026-12-07",
  "posts": [
   {
+   "id": "01",
+   "time": "08:00",
+   "pillar": "hospitality",
+   "topic": "The art of remembering the guest",
+   "caption": "The most luxurious thing a hotel can say is your name. ✨\n\nIn VIP hospitality, the details are the product: the drink you ordered once, the pillow you prefer, the car waiting before you ask.\n\nGreat service isn't loud. It's remembered, quietly, and delivered as if it were effortless.\n\nSave this for your next stay and tell us: what's the small detail that made you feel truly welcome? 👇\n\n#GioMedia #VIPHospitality #LuxuryHotels #GuestExperience #LuxuryService #Hospitality",
+   "alt": "Carousel about the art of remembering guests in VIP hospitality, with photos of a bright hotel bedroom, a mirrored room, champagne glasses, a luxury car, a spa and a rooftop terrace at sunset.",
+   "sources": [],
+   "slides": [
+    {
+     "kicker": "VIP Hospitality",
+     "title": "The Art of Remembering",
+     "sub": "Luxury is not what you offer. It is what you never forget.",
+     "img": "https://cdn.pixabay.com/photo/2018/11/09/10/39/bed-3804251_1280.jpg"
+    },
+    {
+     "kicker": "01 · The name",
+     "title": "Say the Name",
+     "sub": "The warmest welcome is a greeting that already knows who you are",
+     "img": "https://cdn.pixabay.com/photo/2013/12/28/10/54/mirror-234637_1280.jpg"
+    },
+    {
+     "kicker": "02 · The detail",
+     "title": "Small Things",
+     "sub": "The favorite drink, the preferred pillow, the table by the window, noted once and never missed",
+     "img": "https://cdn.pixabay.com/photo/2019/12/28/10/45/champagne-4724302_1280.jpg"
+    },
+    {
+     "kicker": "03 · The arrival",
+     "title": "Before You Ask",
+     "sub": "The car is at the door, the room is ready, and nobody mentions the effort",
+     "img": "https://cdn.pixabay.com/photo/2021/10/13/13/20/mercedes-benz-6706665_1280.jpg"
+    },
+    {
+     "kicker": "04 · Discretion",
+     "title": "Quiet Service",
+     "sub": "The best teams stay close without ever crowding the moment",
+     "img": "https://cdn.pixabay.com/photo/2023/09/01/20/06/spa-8227623_1280.jpg"
+    },
+    {
+     "title": "Be Remembered",
+     "sub": "Save this and follow @giomediabr for VIP hospitality and the art of experiences",
+     "img": "https://cdn.pixabay.com/photo/2023/03/14/23/54/darling-7853377_1280.jpg"
+    }
+   ]
+  },
+  {
    "id": "02",
    "time": "12:00",
    "pillar": "ai",

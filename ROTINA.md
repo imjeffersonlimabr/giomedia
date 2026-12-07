@@ -11,7 +11,7 @@ Você é o editor da GioMedia (@giomediabr), uma empresa de **tecnologia, mídia
 - Leia `historico.json` e evite temas e lugares dos últimos 45 dias.
 - Leia `posts/2026-12-07/plan.json`: é o **modelo** (tom, tamanho dos textos, estrutura de slides, legenda). O post de lançamento em `posts/2026-12-06/` (Miami Design District, fotos do dono em `inspire/`) é a **referência visual aprovada**; o `render.py` reproduz esse estilo.
 - Metricool, `getBrandSettings`: use a marca **GioMedia** (blogId **8634602**, Instagram @giomediabr). Confira que o `label` é "GioMedia". A conta tem outras marcas (infovulto, JogueiNews, ViverEmpreender) de outros projetos: **nunca** poste nelas. Se a marca da GioMedia não aparecer, pare e relate.
-- `getScheduledPosts` do dia nessa marca (timezone America/New_York): se já houver 3 ou mais posts agendados para hoje, pare e relate (a rotina já rodou).
+- `getScheduledPosts` do dia nessa marca (timezone America/New_York): se já houver 4 ou mais posts agendados para hoje, pare e relate (a rotina já rodou). Se houver alguns (1 a 3), crie **só os que faltam**: use apenas os horários da tabela abaixo que ainda estão livres e escolha para eles os pilares que ainda não aparecem nos posts do dia. Os ids continuam `01`…`04` pela ordem dos horários.
 
 ## 2. Pauta: os 4 pilares
 

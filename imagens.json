@@ -1,0 +1,605 @@
+{
+ "fonte": "Pixabay (free license)",
+ "imagens": [
+  {
+   "tema": "hotel",
+   "url": "https://cdn.pixabay.com/photo/2018/11/09/10/39/bed-3804251_1280.jpg",
+   "alt": "Bright hotel bedroom"
+  },
+  {
+   "tema": "hotel",
+   "url": "https://cdn.pixabay.com/photo/2015/09/17/10/51/sirmione-943906_1280.jpg",
+   "alt": "Lakeside palace hotel in Sirmione"
+  },
+  {
+   "tema": "hotel",
+   "url": "https://cdn.pixabay.com/photo/2021/12/18/06/13/hotel-6878057_1280.jpg",
+   "alt": "Elegant hotel room"
+  },
+  {
+   "tema": "hotel",
+   "url": "https://cdn.pixabay.com/photo/2014/07/21/19/20/lobby-398845_1280.jpg",
+   "alt": "Grand hotel lobby"
+  },
+  {
+   "tema": "hotel",
+   "url": "https://cdn.pixabay.com/photo/2019/11/06/15/26/hotel-4606414_1280.jpg",
+   "alt": "Hotel corridor"
+  },
+  {
+   "tema": "hotel",
+   "url": "https://cdn.pixabay.com/photo/2017/12/19/19/18/interior-3028529_1280.jpg",
+   "alt": "Hotel interior design"
+  },
+  {
+   "tema": "hotel",
+   "url": "https://cdn.pixabay.com/photo/2013/12/28/10/54/mirror-234637_1280.jpg",
+   "alt": "Mirrored classic interior"
+  },
+  {
+   "tema": "resort",
+   "url": "https://cdn.pixabay.com/photo/2017/01/07/18/07/maldives-1961132_1280.jpg",
+   "alt": "Maldives overwater villas"
+  },
+  {
+   "tema": "resort",
+   "url": "https://cdn.pixabay.com/photo/2018/11/09/10/32/villa-3804226_1280.jpg",
+   "alt": "Villa resort with pool"
+  },
+  {
+   "tema": "resort",
+   "url": "https://cdn.pixabay.com/photo/2021/09/10/13/56/deck-chairs-6613331_1280.jpg",
+   "alt": "Deck chairs by the sea"
+  },
+  {
+   "tema": "resort",
+   "url": "https://cdn.pixabay.com/photo/2015/11/15/14/31/veligandu-island-1044367_1280.jpg",
+   "alt": "Veligandu Island, Maldives"
+  },
+  {
+   "tema": "resort",
+   "url": "https://cdn.pixabay.com/photo/2017/09/09/20/20/paradise-2733299_1280.jpg",
+   "alt": "Maldives paradise"
+  },
+  {
+   "tema": "resort",
+   "url": "https://cdn.pixabay.com/photo/2020/01/27/22/29/sunset-4798499_1280.jpg",
+   "alt": "Sunset in Tahiti"
+  },
+  {
+   "tema": "resort",
+   "url": "https://cdn.pixabay.com/photo/2021/11/17/15/22/beach-6803835_1280.jpg",
+   "alt": "Beach resort"
+  },
+  {
+   "tema": "resort",
+   "url": "https://cdn.pixabay.com/photo/2022/02/17/07/29/ocean-7018111_1280.jpg",
+   "alt": "Ocean beach resort"
+  },
+  {
+   "tema": "resort",
+   "url": "https://cdn.pixabay.com/photo/2022/08/22/18/59/greece-7404340_1280.jpg",
+   "alt": "Crete coastline"
+  },
+  {
+   "tema": "resort",
+   "url": "https://cdn.pixabay.com/photo/2016/12/27/04/10/palm-tree-1933222_1280.jpg",
+   "alt": "Palm trees on the beach"
+  },
+  {
+   "tema": "yacht",
+   "url": "https://cdn.pixabay.com/photo/2017/10/01/18/47/trimaran-2806616_1280.jpg",
+   "alt": "Trimaran yacht"
+  },
+  {
+   "tema": "yacht",
+   "url": "https://cdn.pixabay.com/photo/2026/09/12/12/41/aysegulaytoren-antalya-10471555_1280.jpg",
+   "alt": "Antalya harbor"
+  },
+  {
+   "tema": "yacht",
+   "url": "https://cdn.pixabay.com/photo/2020/07/11/17/24/sailboat-5394795_1280.jpg",
+   "alt": "Sailing yacht"
+  },
+  {
+   "tema": "yacht",
+   "url": "https://cdn.pixabay.com/photo/2013/08/12/18/08/yacht-deck-171897_1280.jpg",
+   "alt": "Yacht deck"
+  },
+  {
+   "tema": "yacht",
+   "url": "https://cdn.pixabay.com/photo/2022/03/08/16/32/yacht-7056132_1280.jpg",
+   "alt": "Motor yacht"
+  },
+  {
+   "tema": "yacht",
+   "url": "https://cdn.pixabay.com/photo/2018/01/02/14/41/superyacht-3056331_1280.jpg",
+   "alt": "Superyacht"
+  },
+  {
+   "tema": "yacht",
+   "url": "https://cdn.pixabay.com/photo/2014/05/23/09/51/croatia-351852_1280.jpg",
+   "alt": "Adriatic coast, Croatia"
+  },
+  {
+   "tema": "yacht",
+   "url": "https://cdn.pixabay.com/photo/2014/04/05/11/29/boats-315932_1280.jpg",
+   "alt": "Boats in the harbor"
+  },
+  {
+   "tema": "yacht",
+   "url": "https://cdn.pixabay.com/photo/2026/06/13/03/06/ahmetyuksek-amalfi-10329298_1280.jpg",
+   "alt": "Amalfi coastal town"
+  },
+  {
+   "tema": "aviation",
+   "url": "https://cdn.pixabay.com/photo/2019/10/24/06/16/aircraft-4573459_1280.jpg",
+   "alt": "Aircraft turbine"
+  },
+  {
+   "tema": "aviation",
+   "url": "https://cdn.pixabay.com/photo/2023/08/19/19/57/private-jet-8201121_1280.jpg",
+   "alt": "Private jet"
+  },
+  {
+   "tema": "dining",
+   "url": "https://cdn.pixabay.com/photo/2019/06/18/10/46/platting-4282016_1280.jpg",
+   "alt": "Chef plating a dish"
+  },
+  {
+   "tema": "dining",
+   "url": "https://cdn.pixabay.com/photo/2018/03/27/11/01/food-3265674_1280.jpg",
+   "alt": "Gourmet plate"
+  },
+  {
+   "tema": "dining",
+   "url": "https://cdn.pixabay.com/photo/2023/02/11/11/36/dining-table-7782609_1280.jpg",
+   "alt": "Elegant dining table"
+  },
+  {
+   "tema": "dining",
+   "url": "https://cdn.pixabay.com/photo/2017/05/24/22/54/truffle-2341781_1280.jpg",
+   "alt": "Truffle on a fork"
+  },
+  {
+   "tema": "dining",
+   "url": "https://cdn.pixabay.com/photo/2023/02/01/03/50/fish-7759503_1280.jpg",
+   "alt": "Sashimi"
+  },
+  {
+   "tema": "dining",
+   "url": "https://cdn.pixabay.com/photo/2022/12/26/19/57/sparkling-wine-7679665_1280.jpg",
+   "alt": "Sparkling wine"
+  },
+  {
+   "tema": "dining",
+   "url": "https://cdn.pixabay.com/photo/2019/12/28/10/45/champagne-4724302_1280.jpg",
+   "alt": "Champagne glasses"
+  },
+  {
+   "tema": "dining",
+   "url": "https://cdn.pixabay.com/photo/2014/06/06/08/03/wine-bottles-363214_1280.jpg",
+   "alt": "Wine cellar"
+  },
+  {
+   "tema": "dining",
+   "url": "https://cdn.pixabay.com/photo/2013/02/24/23/03/frescobaldi-85896_1280.jpg",
+   "alt": "Vineyard estate"
+  },
+  {
+   "tema": "dining",
+   "url": "https://cdn.pixabay.com/photo/2017/11/12/18/15/wine-glass-2943328_1280.jpg",
+   "alt": "Red wine glass"
+  },
+  {
+   "tema": "city",
+   "url": "https://cdn.pixabay.com/photo/2012/07/03/11/30/dubai-51178_1280.jpg",
+   "alt": "Burj Khalifa, Dubai"
+  },
+  {
+   "tema": "city",
+   "url": "https://cdn.pixabay.com/photo/2016/05/27/19/23/dubai-1420494_1280.jpg",
+   "alt": "Dubai tower"
+  },
+  {
+   "tema": "city",
+   "url": "https://cdn.pixabay.com/photo/2019/06/10/20/50/dubai-4265306_1280.jpg",
+   "alt": "Dubai Frame"
+  },
+  {
+   "tema": "city",
+   "url": "https://cdn.pixabay.com/photo/2013/04/07/21/31/louvre-101640_1280.jpg",
+   "alt": "Louvre, Paris"
+  },
+  {
+   "tema": "city",
+   "url": "https://cdn.pixabay.com/photo/2015/04/15/01/39/paris-723133_1280.jpg",
+   "alt": "Paris at night"
+  },
+  {
+   "tema": "city",
+   "url": "https://cdn.pixabay.com/photo/2021/10/02/11/43/empire-state-building-6675010_1280.jpg",
+   "alt": "Empire State Building"
+  },
+  {
+   "tema": "city",
+   "url": "https://cdn.pixabay.com/photo/2019/07/25/15/47/nyc-4362914_1280.jpg",
+   "alt": "New York City"
+  },
+  {
+   "tema": "city",
+   "url": "https://cdn.pixabay.com/photo/2022/12/28/16/27/bridge-7683318_1280.jpg",
+   "alt": "Brooklyn Bridge"
+  },
+  {
+   "tema": "city",
+   "url": "https://cdn.pixabay.com/photo/2019/12/08/05/51/japan-4680483_1280.jpg",
+   "alt": "Tokyo Tower"
+  },
+  {
+   "tema": "city",
+   "url": "https://cdn.pixabay.com/photo/2017/06/03/16/36/tokyo-tower-2369054_1280.jpg",
+   "alt": "Tokyo at night"
+  },
+  {
+   "tema": "city",
+   "url": "https://cdn.pixabay.com/photo/2020/11/24/10/37/tokyo-5772124_1280.jpg",
+   "alt": "Tokyo street"
+  },
+  {
+   "tema": "city",
+   "url": "https://cdn.pixabay.com/photo/2020/01/31/07/27/temple-4807321_1280.jpg",
+   "alt": "Temple in Japan"
+  },
+  {
+   "tema": "city",
+   "url": "https://cdn.pixabay.com/photo/2014/05/09/14/21/ocean-drive-340806_1280.jpg",
+   "alt": "Ocean Drive, Miami Beach"
+  },
+  {
+   "tema": "city",
+   "url": "https://cdn.pixabay.com/photo/2016/09/04/18/13/miami-1644754_1280.jpg",
+   "alt": "Miami"
+  },
+  {
+   "tema": "city",
+   "url": "https://cdn.pixabay.com/photo/2022/08/21/14/32/london-7401433_1280.jpg",
+   "alt": "London"
+  },
+  {
+   "tema": "city",
+   "url": "https://cdn.pixabay.com/photo/2015/11/21/15/21/london-bus-1055054_1280.jpg",
+   "alt": "London, Big Ben"
+  },
+  {
+   "tema": "destination",
+   "url": "https://cdn.pixabay.com/photo/2017/04/19/10/47/amalfi-2241861_1280.jpg",
+   "alt": "Amalfi Coast"
+  },
+  {
+   "tema": "destination",
+   "url": "https://cdn.pixabay.com/photo/2017/07/01/22/32/italy-2462976_1280.jpg",
+   "alt": "Amalfi Coast, Italy"
+  },
+  {
+   "tema": "destination",
+   "url": "https://cdn.pixabay.com/photo/2019/06/09/21/54/santorini-4263036_1280.jpg",
+   "alt": "Santorini"
+  },
+  {
+   "tema": "destination",
+   "url": "https://cdn.pixabay.com/photo/2017/06/15/03/10/greece-2403950_1280.jpg",
+   "alt": "Santorini, Greece"
+  },
+  {
+   "tema": "destination",
+   "url": "https://cdn.pixabay.com/photo/2018/12/16/12/53/santorini-3878458_1280.jpg",
+   "alt": "Santorini rooftops"
+  },
+  {
+   "tema": "destination",
+   "url": "https://cdn.pixabay.com/photo/2017/08/10/20/25/oia-2627477_1280.jpg",
+   "alt": "Oia walkway"
+  },
+  {
+   "tema": "destination",
+   "url": "https://cdn.pixabay.com/photo/2020/02/23/17/41/switzerland-4874120_1280.jpg",
+   "alt": "Lauterbrunnen, Switzerland"
+  },
+  {
+   "tema": "destination",
+   "url": "https://cdn.pixabay.com/photo/2026/08/24/21/19/solilluna-switzerland-10442726_1280.jpg",
+   "alt": "Swiss mountains"
+  },
+  {
+   "tema": "destination",
+   "url": "https://cdn.pixabay.com/photo/2025/10/29/17/39/switzerland-9925466_1280.jpg",
+   "alt": "Grindelwald, Switzerland"
+  },
+  {
+   "tema": "destination",
+   "url": "https://cdn.pixabay.com/photo/2023/08/14/21/44/mountain-8190836_1280.jpg",
+   "alt": "Alpine village"
+  },
+  {
+   "tema": "destination",
+   "url": "https://cdn.pixabay.com/photo/2019/12/27/22/58/como-4723597_1280.jpg",
+   "alt": "Villa del Balbianello, Lake Como"
+  },
+  {
+   "tema": "destination",
+   "url": "https://cdn.pixabay.com/photo/2022/10/09/18/29/villa-del-balbianello-7509904_1280.jpg",
+   "alt": "Lake Como villa"
+  },
+  {
+   "tema": "destination",
+   "url": "https://cdn.pixabay.com/photo/2023/02/08/22/45/bellagio-7777666_1280.jpg",
+   "alt": "Bellagio, Italy"
+  },
+  {
+   "tema": "destination",
+   "url": "https://cdn.pixabay.com/photo/2021/03/17/11/08/lake-6102085_1280.jpg",
+   "alt": "Lake Como"
+  },
+  {
+   "tema": "destination",
+   "url": "https://cdn.pixabay.com/photo/2019/06/12/21/09/ocean-4270250_1280.jpg",
+   "alt": "Bali coast"
+  },
+  {
+   "tema": "destination",
+   "url": "https://cdn.pixabay.com/photo/2019/02/27/14/10/lodge-4024129_1280.jpg",
+   "alt": "Safari lodge, Africa"
+  },
+  {
+   "tema": "destination",
+   "url": "https://cdn.pixabay.com/photo/2025/11/28/15/29/zebras-9983175_1280.jpg",
+   "alt": "Zebras on the savannah"
+  },
+  {
+   "tema": "destination",
+   "url": "https://cdn.pixabay.com/photo/2023/09/14/19/46/elephant-8253639_1280.jpg",
+   "alt": "Elephant in Botswana"
+  },
+  {
+   "tema": "wellness",
+   "url": "https://cdn.pixabay.com/photo/2016/08/11/02/23/massage-therapy-1584711_1280.jpg",
+   "alt": "Massage therapy with candles"
+  },
+  {
+   "tema": "wellness",
+   "url": "https://cdn.pixabay.com/photo/2023/09/01/20/06/spa-8227623_1280.jpg",
+   "alt": "Spa"
+  },
+  {
+   "tema": "wellness",
+   "url": "https://cdn.pixabay.com/photo/2016/06/03/16/03/essential-oils-1433693_1280.jpg",
+   "alt": "Essential oils"
+  },
+  {
+   "tema": "wellness",
+   "url": "https://cdn.pixabay.com/photo/2024/01/03/00/00/sauna-8484209_1280.jpg",
+   "alt": "Sauna interior design"
+  },
+  {
+   "tema": "wellness",
+   "url": "https://cdn.pixabay.com/photo/2024/01/02/23/59/bathroom-8484203_1280.jpg",
+   "alt": "Spa bathroom"
+  },
+  {
+   "tema": "cars",
+   "url": "https://cdn.pixabay.com/photo/2021/10/13/13/20/mercedes-benz-6706665_1280.jpg",
+   "alt": "Luxury car"
+  },
+  {
+   "tema": "cars",
+   "url": "https://cdn.pixabay.com/photo/2024/07/13/07/40/cars-8891625_1280.jpg",
+   "alt": "Supercars"
+  },
+  {
+   "tema": "cars",
+   "url": "https://cdn.pixabay.com/photo/2023/07/21/15/20/car-8141820_1280.jpg",
+   "alt": "Luxury car detail"
+  },
+  {
+   "tema": "cars",
+   "url": "https://cdn.pixabay.com/photo/2023/06/08/22/53/sports-car-8050532_1280.jpg",
+   "alt": "Sports car"
+  },
+  {
+   "tema": "cars",
+   "url": "https://cdn.pixabay.com/photo/2021/08/26/17/08/cadillac-6576666_1280.jpg",
+   "alt": "Vintage Cadillac"
+  },
+  {
+   "tema": "cars",
+   "url": "https://cdn.pixabay.com/photo/2019/11/05/12/05/oldtimer-4603360_1280.jpg",
+   "alt": "American classic car"
+  },
+  {
+   "tema": "style",
+   "url": "https://cdn.pixabay.com/photo/2017/08/02/12/44/accessories-2571416_1280.jpg",
+   "alt": "Designer accessories"
+  },
+  {
+   "tema": "style",
+   "url": "https://cdn.pixabay.com/photo/2020/06/13/13/01/clock-5294192_1280.jpg",
+   "alt": "Watch dial"
+  },
+  {
+   "tema": "style",
+   "url": "https://cdn.pixabay.com/photo/2014/07/15/20/09/wristwatch-394204_1280.jpg",
+   "alt": "Luxury wristwatch"
+  },
+  {
+   "tema": "style",
+   "url": "https://cdn.pixabay.com/photo/2018/04/15/03/48/jewelry-3320799_1280.jpg",
+   "alt": "Jewelry"
+  },
+  {
+   "tema": "style",
+   "url": "https://cdn.pixabay.com/photo/2018/05/13/16/16/fashion-3396976_1280.jpg",
+   "alt": "Haute couture"
+  },
+  {
+   "tema": "style",
+   "url": "https://cdn.pixabay.com/photo/2016/07/04/06/04/beijing-1496006_1280.jpg",
+   "alt": "Luxury shopping mall"
+  },
+  {
+   "tema": "ai",
+   "url": "https://cdn.pixabay.com/photo/2023/05/29/18/53/woman-8026954_1280.jpg",
+   "alt": "Woman and artificial intelligence"
+  },
+  {
+   "tema": "ai",
+   "url": "https://cdn.pixabay.com/photo/2013/10/18/07/44/network-197303_1280.jpg",
+   "alt": "Network connections"
+  },
+  {
+   "tema": "content",
+   "url": "https://cdn.pixabay.com/photo/2021/01/31/22/07/camera-5968756_1280.jpg",
+   "alt": "Cinema camera"
+  },
+  {
+   "tema": "content",
+   "url": "https://cdn.pixabay.com/photo/2021/01/31/22/08/camera-5968758_1280.jpg",
+   "alt": "Cinema camera rig"
+  },
+  {
+   "tema": "content",
+   "url": "https://cdn.pixabay.com/photo/2020/06/13/04/01/online-5292579_1280.jpg",
+   "alt": "Online video"
+  },
+  {
+   "tema": "content",
+   "url": "https://cdn.pixabay.com/photo/2021/05/16/17/08/instagram-6258694_1280.jpg",
+   "alt": "Instagram grid"
+  },
+  {
+   "tema": "content",
+   "url": "https://cdn.pixabay.com/photo/2023/08/13/17/54/drone-8188144_1280.jpg",
+   "alt": "Drone"
+  },
+  {
+   "tema": "content",
+   "url": "https://cdn.pixabay.com/photo/2022/07/07/17/37/dji-7307627_1280.jpg",
+   "alt": "Camera drone"
+  },
+  {
+   "tema": "content",
+   "url": "https://cdn.pixabay.com/photo/2017/08/06/18/32/drone-2594961_1280.jpg",
+   "alt": "Aerial drone photography"
+  },
+  {
+   "tema": "content",
+   "url": "https://cdn.pixabay.com/photo/2018/10/26/16/52/mic-3774927_1280.jpg",
+   "alt": "Podcast microphone"
+  },
+  {
+   "tema": "content",
+   "url": "https://cdn.pixabay.com/photo/2017/04/15/18/00/studio-microphone-2233079_1280.jpg",
+   "alt": "Studio microphone"
+  },
+  {
+   "tema": "content",
+   "url": "https://cdn.pixabay.com/photo/2019/10/15/01/11/ipad-4550306_1280.jpg",
+   "alt": "Editing on an iPad"
+  },
+  {
+   "tema": "event",
+   "url": "https://cdn.pixabay.com/photo/2016/07/31/09/28/ball-1558667_1280.jpg",
+   "alt": "Opera ball"
+  },
+  {
+   "tema": "event",
+   "url": "https://cdn.pixabay.com/photo/2024/08/06/10/43/wine-8949009_1280.jpg",
+   "alt": "Wedding toast"
+  },
+  {
+   "tema": "event",
+   "url": "https://cdn.pixabay.com/photo/2023/04/29/06/33/color-7957849_1280.jpg",
+   "alt": "Fireworks"
+  },
+  {
+   "tema": "event",
+   "url": "https://cdn.pixabay.com/photo/2020/11/12/17/14/concert-5736160_1280.jpg",
+   "alt": "Concert crowd"
+  },
+  {
+   "tema": "event",
+   "url": "https://cdn.pixabay.com/photo/2023/03/14/23/54/darling-7853377_1280.jpg",
+   "alt": "Rooftop terrace"
+  },
+  {
+   "tema": "event",
+   "url": "https://cdn.pixabay.com/photo/2013/10/16/16/26/hermitage-196374_1280.jpg",
+   "alt": "Winter Palace interior"
+  },
+  {
+   "tema": "service",
+   "url": "https://cdn.pixabay.com/photo/2025/06/04/22/43/facade-9641925_1280.jpg",
+   "alt": "Building facade"
+  },
+  {
+   "tema": "service",
+   "url": "https://cdn.pixabay.com/photo/2021/02/06/18/07/vienna-5988895_1280.jpg",
+   "alt": "Vienna"
+  },
+  {
+   "tema": "ai",
+   "url": "https://cdn.pixabay.com/photo/2014/12/11/22/09/board-564811_1280.jpg",
+   "alt": "Circuit board"
+  },
+  {
+   "tema": "ai",
+   "url": "https://cdn.pixabay.com/photo/2020/02/27/16/59/gpu-4885250_1280.jpg",
+   "alt": "Graphics card (GPU)"
+  },
+  {
+   "tema": "ai",
+   "url": "https://cdn.pixabay.com/photo/2020/08/19/17/49/microprocessor-5501656_1280.jpg",
+   "alt": "Microprocessor"
+  },
+  {
+   "tema": "ai",
+   "url": "https://cdn.pixabay.com/photo/2017/09/25/11/56/server-2784908_1280.jpg",
+   "alt": "Servers in cyberspace"
+  },
+  {
+   "tema": "ai",
+   "url": "https://cdn.pixabay.com/photo/2016/05/06/17/55/server-room-1376349_1280.jpg",
+   "alt": "Data center server room"
+  },
+  {
+   "tema": "ai",
+   "url": "https://cdn.pixabay.com/photo/2016/08/04/08/07/code-1568556_1280.jpg",
+   "alt": "Code on screen"
+  },
+  {
+   "tema": "ai",
+   "url": "https://cdn.pixabay.com/photo/2018/08/22/06/47/code-3622942_1280.jpg",
+   "alt": "HTML code"
+  },
+  {
+   "tema": "ai",
+   "url": "https://cdn.pixabay.com/photo/2016/10/12/13/33/neo-urban-1734494_1280.jpg",
+   "alt": "Laptop in a modern space"
+  },
+  {
+   "tema": "ai",
+   "url": "https://cdn.pixabay.com/photo/2024/01/03/14/26/teen-8485578_1280.jpg",
+   "alt": "Virtual reality headset"
+  },
+  {
+   "tema": "ai",
+   "url": "https://cdn.pixabay.com/photo/2021/11/11/23/20/ipad-6787490_1280.jpg",
+   "alt": "Tablet on a desk"
+  },
+  {
+   "tema": "ai",
+   "url": "https://cdn.pixabay.com/photo/2020/06/06/18/42/station-5267742_1280.jpg",
+   "alt": "Futuristic escalator"
+  }
+ ]
+}

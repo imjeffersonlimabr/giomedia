@@ -1,6 +1,26 @@
 [
- {"date": "2026-12-07", "pillar": "luxury", "topic": "Miami Design District (launch post)", "cover_title": "MIAMI DESIGN DISTRICT"},
- {"date": "2026-12-07", "pillar": "ai", "topic": "AI concierge in luxury hospitality", "cover_title": "THE NEW CONCIERGE"},
- {"date": "2026-12-07", "pillar": "luxury", "topic": "Lake Como, Villa del Balbianello", "cover_title": "LAKE COMO"},
- {"date": "2026-12-07", "pillar": "media", "topic": "AI in luxury content production", "cover_title": "AI WON'T REPLACE TASTE"}
+ {
+  "date": "2026-12-06",
+  "pillar": "luxury",
+  "topic": "Miami Design District (launch post)",
+  "cover_title": "MIAMI DESIGN DISTRICT"
+ },
+ {
+  "date": "2026-12-07",
+  "pillar": "ai",
+  "topic": "AI concierge in luxury hospitality",
+  "cover_title": "THE NEW CONCIERGE"
+ },
+ {
+  "date": "2026-12-07",
+  "pillar": "luxury",
+  "topic": "Lake Como, Villa del Balbianello",
+  "cover_title": "LAKE COMO"
+ },
+ {
+  "date": "2026-12-07",
+  "pillar": "media",
+  "topic": "AI in luxury content production",
+  "cover_title": "AI WON'T REPLACE TASTE"
+ }
 ]

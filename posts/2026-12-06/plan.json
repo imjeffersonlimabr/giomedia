@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-06",
+ "posts": [
+  {
+   "id": "01",
+   "time": "NOW",
+   "pillar": "luxury",
+   "topic": "Miami Design District (launch post, owner photos)",
+   "ready": true,
+   "caption": "Welcome to GioMedia. ✨\n\nWe start where architecture, fashion and hospitality share the same street: the Miami Design District.\n\n🏛️ A Louis Vuitton facade wrapped in a sculpted white diamond screen\n🔮 Buckminster Fuller's Fly's Eye Dome, a 24-foot geodesic vision rising over still water in Palm Court\n🛍️ Boutiques where marble, plaster and soft light do the selling\n\nThis is the kind of place we love to tell stories about: spaces designed to be felt, not just seen.\n\nWhich corner of the Design District would you visit first?\n\n#GioMedia #MiamiDesignDistrict #VIPHospitality #LuxuryTravel #Miami #ArchitectureLovers",
+   "alt": "Carousel of the Miami Design District: the Palm Court with the Fly's Eye Dome, the white lattice Louis Vuitton facade, the dome over still water and a marble boutique interior.",
+   "sources": [
+    "https://www.dezeen.com/2014/12/02/buckminster-fuller-flys-eye-dome-installation-miami-design-district/",
+    "https://www.miamidesigndistrict.com/listing/buckminster-fuller-flys-eye-dome/",
+    "https://www.dezeen.com/2022/01/29/marcel-wanders-louis-vuitton-store-miami-design-district-diamond-facade/"
+   ],
+   "slides": [
+    {
+     "file": "inspire/01-cover.png"
+    },
+    {
+     "file": "inspire/02-the-facade.png"
+    },
+    {
+     "file": "inspire/03-the-dome.png"
+    },
+    {
+     "file": "inspire/04-the-boutique.png"
+    }
+   ]
+  }
+ ]
+}

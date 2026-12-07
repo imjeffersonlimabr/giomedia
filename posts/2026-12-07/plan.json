@@ -2,53 +2,149 @@
  "date": "2026-12-07",
  "posts": [
   {
-   "id": "01", "time": "08:00", "pillar": "luxury", "topic": "Miami Design District (launch post, owner photos)",
-   "ready": true,
-   "caption": "Welcome to GioMedia. ✨\n\nWe start where architecture, fashion and hospitality share the same street: the Miami Design District.\n\n🏛️ A Louis Vuitton facade wrapped in a sculpted white diamond screen\n🔮 Buckminster Fuller's Fly's Eye Dome, a 24-foot geodesic vision rising over still water in Palm Court\n🛍️ Boutiques where marble, plaster and soft light do the selling\n\nThis is the kind of place we love to tell stories about: spaces designed to be felt, not just seen.\n\nWhich corner of the Design District would you visit first?\n\n#GioMedia #MiamiDesignDistrict #VIPHospitality #LuxuryTravel #Miami #ArchitectureLovers",
-   "alt": "Carousel of the Miami Design District: the Palm Court with the Fly's Eye Dome, the white lattice Louis Vuitton facade, the dome over still water and a marble boutique interior.",
-   "sources": ["https://www.dezeen.com/2014/12/02/buckminster-fuller-flys-eye-dome-installation-miami-design-district/", "https://www.miamidesigndistrict.com/listing/buckminster-fuller-flys-eye-dome/", "https://www.dezeen.com/2022/01/29/marcel-wanders-louis-vuitton-store-miami-design-district-diamond-facade/"],
-   "slides": [{"file": "inspire/01-cover.png"}, {"file": "inspire/02-the-facade.png"}, {"file": "inspire/03-the-dome.png"}, {"file": "inspire/04-the-boutique.png"}]
-  },
-  {
-   "id": "02", "time": "12:00", "pillar": "ai", "topic": "AI concierge in luxury hospitality",
+   "id": "02",
+   "time": "12:00",
+   "pillar": "ai",
+   "topic": "AI concierge in luxury hospitality",
    "caption": "The best concierge remembers everything. Now, so does the software. 🤖🛎️\n\nLuxury hotels are using AI to anticipate preferences, answer requests at any hour and personalize every stay. But the real upgrade isn't the algorithm: it's the time it gives back to people.\n\nTechnology handles the routine. Humans create the moments guests remember.\n\nWould you trust an AI concierge with your next trip? Tell us below 👇\n\n#GioMedia #AIinHospitality #LuxuryHotels #VIPHospitality #HospitalityTech #ArtificialIntelligence",
    "alt": "Carousel about AI concierges in luxury hotels, with photos of a grand lobby, a hotel room, a smartphone, a chef plating a dish, a hotel corridor and the Dubai skyline.",
-   "sources": ["https://www.hvs.com/article/10321-AI-and-the-Next-Wave-of-Hotel-Technology", "https://insights.ehl.edu/ai-in-hospitality-industry"],
+   "sources": [
+    "https://www.hvs.com/article/10321-AI-and-the-Next-Wave-of-Hotel-Technology",
+    "https://insights.ehl.edu/ai-in-hospitality-industry"
+   ],
    "slides": [
-    {"kicker": "AI × Hospitality", "title": "The New Concierge", "sub": "AI remembers every preference. People turn it into a moment.", "img": "https://cdn.pixabay.com/photo/2014/07/21/19/20/lobby-398845_1280.jpg"},
-    {"kicker": "01 · Before you ask", "title": "Anticipation", "sub": "Pillow, temperature, the table by the window, all set before you arrive", "img": "https://cdn.pixabay.com/photo/2021/12/18/06/13/hotel-6878057_1280.jpg"},
-    {"kicker": "02 · Always on", "title": "Instant Answers", "sub": "Reservations, transfers and late-night requests handled in seconds, at any hour", "img": "https://cdn.pixabay.com/photo/2020/10/24/17/57/hand-5682222_1280.jpg"},
-    {"kicker": "03 · The human edge", "title": "Human Touch, Amplified", "sub": "Freed from routine tasks, the team has time for what guests remember", "img": "https://cdn.pixabay.com/photo/2019/06/18/10/46/platting-4282016_1280.jpg"},
-    {"kicker": "04 · Trust", "title": "Privacy First", "sub": "In VIP hospitality, discretion is the product. Guest data deserves the same care.", "img": "https://cdn.pixabay.com/photo/2019/11/06/15/26/hotel-4606414_1280.jpg"},
-    {"title": "Where Luxury Meets Tech", "sub": "Follow @giomediabr for VIP hospitality, AI and the art of experiences", "img": "https://cdn.pixabay.com/photo/2012/07/03/11/30/dubai-51178_1280.jpg"}
+    {
+     "kicker": "AI × Hospitality",
+     "title": "The New Concierge",
+     "sub": "AI remembers every preference. People turn it into a moment.",
+     "img": "https://cdn.pixabay.com/photo/2014/07/21/19/20/lobby-398845_1280.jpg"
+    },
+    {
+     "kicker": "01 · Before you ask",
+     "title": "Anticipation",
+     "sub": "Pillow, temperature, the table by the window, all set before you arrive",
+     "img": "https://cdn.pixabay.com/photo/2021/12/18/06/13/hotel-6878057_1280.jpg"
+    },
+    {
+     "kicker": "02 · Always on",
+     "title": "Instant Answers",
+     "sub": "Reservations, transfers and late-night requests handled in seconds, at any hour",
+     "img": "https://cdn.pixabay.com/photo/2020/10/24/17/57/hand-5682222_1280.jpg"
+    },
+    {
+     "kicker": "03 · The human edge",
+     "title": "Human Touch, Amplified",
+     "sub": "Freed from routine tasks, the team has time for what guests remember",
+     "img": "https://cdn.pixabay.com/photo/2019/06/18/10/46/platting-4282016_1280.jpg"
+    },
+    {
+     "kicker": "04 · Trust",
+     "title": "Privacy First",
+     "sub": "In VIP hospitality, discretion is the product. Guest data deserves the same care.",
+     "img": "https://cdn.pixabay.com/photo/2019/11/06/15/26/hotel-4606414_1280.jpg"
+    },
+    {
+     "title": "Where Luxury Meets Tech",
+     "sub": "Follow @giomediabr for VIP hospitality, AI and the art of experiences",
+     "img": "https://cdn.pixabay.com/photo/2012/07/03/11/30/dubai-51178_1280.jpg"
+    }
    ]
   },
   {
-   "id": "03", "time": "16:00", "pillar": "luxury", "topic": "Lake Como, Villa del Balbianello",
+   "id": "03",
+   "time": "16:00",
+   "pillar": "luxury",
+   "topic": "Lake Como, Villa del Balbianello",
    "caption": "Some places don't need to try. Lake Como is one of them. 🇮🇹\n\n🏛️ Villa del Balbianello, in Lenno, with its famous loggia and terraced gardens over the water\n🎬 The villa where James Bond recovers in Casino Royale (2006)\n🌿 Bellagio, the village on the promontory where the lake's branches meet\n🛥️ And the best way to arrive anywhere: by private boat\n\nThis is slow luxury: fewer stops, longer views, better moments.\n\nSave this for your next Italy trip and tell us: villa, boat or dinner by the water?\n\n#GioMedia #LakeComo #LuxuryTravel #ItalyTravel #VillaDelBalbianello #SlowTravel",
    "alt": "Carousel about Lake Como: Villa del Balbianello, the lake, Bellagio, a motor yacht and an elegant dining table.",
-   "sources": ["https://en.wikipedia.org/wiki/Villa_del_Balbianello", "https://www.italia.it/en/lombardy/como/villa-del-balbianello"],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Villa_del_Balbianello",
+    "https://www.italia.it/en/lombardy/como/villa-del-balbianello"
+   ],
    "slides": [
-    {"title": "Lake Como", "sub": "Villas, still water and the art of slow luxury", "img": "https://cdn.pixabay.com/photo/2019/12/27/22/58/como-4723597_1280.jpg"},
-    {"kicker": "01 · The icon", "title": "Villa del Balbianello", "sub": "A lakeside estate in Lenno, known for its loggia and terraced gardens", "img": "https://cdn.pixabay.com/photo/2022/10/09/18/29/villa-del-balbianello-7509904_1280.jpg"},
-    {"kicker": "02 · On screen", "title": "A Bond Location", "sub": "The villa where 007 recovers in Casino Royale (2006)", "img": "https://cdn.pixabay.com/photo/2021/03/17/11/08/lake-6102085_1280.jpg"},
-    {"kicker": "03 · The village", "title": "Bellagio", "sub": "A promontory village where the lake's branches meet", "img": "https://cdn.pixabay.com/photo/2023/02/08/22/45/bellagio-7777666_1280.jpg"},
-    {"kicker": "04 · The arrival", "title": "Arrive by Water", "sub": "A private boat transfer turns every villa visit into the experience itself", "img": "https://cdn.pixabay.com/photo/2022/03/08/16/32/yacht-7056132_1280.jpg"},
-    {"title": "Save It for Spring", "sub": "Planning Lake Como? Save this guide and follow @giomediabr", "img": "https://cdn.pixabay.com/photo/2023/02/11/11/36/dining-table-7782609_1280.jpg"}
+    {
+     "title": "Lake Como",
+     "sub": "Villas, still water and the art of slow luxury",
+     "img": "https://cdn.pixabay.com/photo/2019/12/27/22/58/como-4723597_1280.jpg"
+    },
+    {
+     "kicker": "01 · The icon",
+     "title": "Villa del Balbianello",
+     "sub": "A lakeside estate in Lenno, known for its loggia and terraced gardens",
+     "img": "https://cdn.pixabay.com/photo/2022/10/09/18/29/villa-del-balbianello-7509904_1280.jpg"
+    },
+    {
+     "kicker": "02 · On screen",
+     "title": "A Bond Location",
+     "sub": "The villa where 007 recovers in Casino Royale (2006)",
+     "img": "https://cdn.pixabay.com/photo/2021/03/17/11/08/lake-6102085_1280.jpg"
+    },
+    {
+     "kicker": "03 · The village",
+     "title": "Bellagio",
+     "sub": "A promontory village where the lake's branches meet",
+     "img": "https://cdn.pixabay.com/photo/2023/02/08/22/45/bellagio-7777666_1280.jpg"
+    },
+    {
+     "kicker": "04 · The arrival",
+     "title": "Arrive by Water",
+     "sub": "A private boat transfer turns every villa visit into the experience itself",
+     "img": "https://cdn.pixabay.com/photo/2022/03/08/16/32/yacht-7056132_1280.jpg"
+    },
+    {
+     "title": "Save It for Spring",
+     "sub": "Planning Lake Como? Save this guide and follow @giomediabr",
+     "img": "https://cdn.pixabay.com/photo/2023/02/11/11/36/dining-table-7782609_1280.jpg"
+    }
    ]
   },
   {
-   "id": "04", "time": "20:00", "pillar": "media", "topic": "AI in luxury content production",
+   "id": "04",
+   "time": "20:00",
+   "pillar": "media",
+   "topic": "AI in luxury content production",
    "caption": "AI can make a thousand images. It can't decide which one feels like your brand. 🎬\n\nIn luxury content, AI is winning where speed matters: versions, formats, languages and seasonal edits. But hero campaigns still rely on real places, real people and real light, guided by a clear creative direction.\n\nAt GioMedia, we use technology to scale the craft, never to replace it.\n\nWhere do you draw the line on AI in content? 👇\n\n#GioMedia #ContentCreation #AIContent #LuxuryMarketing #CreativeDirection #MediaProduction",
-   "alt": "Carousel about AI in luxury content production, with photos of a cinema camera, editing on a tablet, a camera rig, Santorini, an AI brain illustration and a drone.",
-   "sources": ["https://www.glossy.co/fashion/luxury/luxury-fashions-ai-marketing-experiments-hit-a-turning-point", "https://resident.com/technology-and-digital-resources/2026/08/19/the-quiet-revolution-in-luxury-brand-video-why-your-favorite-labels-are-embracing-generative-ai"],
+   "alt": "Carousel about AI in luxury content production, with photos of a cinema camera, editing on a tablet, a camera rig, Santorini, a microprocessor and a drone.",
+   "sources": [
+    "https://www.glossy.co/fashion/luxury/luxury-fashions-ai-marketing-experiments-hit-a-turning-point",
+    "https://resident.com/technology-and-digital-resources/2026/08/19/the-quiet-revolution-in-luxury-brand-video-why-your-favorite-labels-are-embracing-generative-ai"
+   ],
    "slides": [
-    {"kicker": "Media × AI", "title": "AI Won't Replace Taste", "sub": "How luxury brands use AI in content without losing their soul", "img": "https://cdn.pixabay.com/photo/2021/01/31/22/07/camera-5968756_1280.jpg"},
-    {"kicker": "01 · Scale", "title": "Versions at Speed", "sub": "AI shines at variations: formats, languages and seasonal edits", "img": "https://cdn.pixabay.com/photo/2019/10/15/01/11/ipad-4550306_1280.jpg"},
-    {"kicker": "02 · The brief", "title": "Direction Is Everything", "sub": "A precise brief, and the discipline to discard anything off-tone", "img": "https://cdn.pixabay.com/photo/2021/01/31/22/08/camera-5968758_1280.jpg"},
-    {"kicker": "03 · The original", "title": "Real Moments Win", "sub": "Hero campaigns still rely on real places, real people and real light", "img": "https://cdn.pixabay.com/photo/2017/06/15/03/10/greece-2403950_1280.jpg"},
-    {"kicker": "04 · Trust", "title": "Be Transparent", "sub": "Label AI-generated visuals. Trust is the most valuable luxury asset.", "img": "https://cdn.pixabay.com/photo/2023/05/29/18/53/woman-8026954_1280.jpg"},
-    {"title": "Crafted by GioMedia", "sub": "Content, technology and VIP hospitality. Follow @giomediabr", "img": "https://cdn.pixabay.com/photo/2017/08/06/18/32/drone-2594961_1280.jpg"}
+    {
+     "kicker": "Media × AI",
+     "title": "AI Won't Replace Taste",
+     "sub": "How luxury brands use AI in content without losing their soul",
+     "img": "https://cdn.pixabay.com/photo/2021/01/31/22/07/camera-5968756_1280.jpg"
+    },
+    {
+     "kicker": "01 · Scale",
+     "title": "Versions at Speed",
+     "sub": "AI shines at variations: formats, languages and seasonal edits",
+     "img": "https://cdn.pixabay.com/photo/2019/10/15/01/11/ipad-4550306_1280.jpg"
+    },
+    {
+     "kicker": "02 · The brief",
+     "title": "Direction Is Everything",
+     "sub": "A precise brief, and the discipline to discard anything off-tone",
+     "img": "https://cdn.pixabay.com/photo/2021/01/31/22/08/camera-5968758_1280.jpg"
+    },
+    {
+     "kicker": "03 · The original",
+     "title": "Real Moments Win",
+     "sub": "Hero campaigns still rely on real places, real people and real light",
+     "img": "https://cdn.pixabay.com/photo/2017/06/15/03/10/greece-2403950_1280.jpg"
+    },
+    {
+     "kicker": "04 · Trust",
+     "title": "Be Transparent",
+     "sub": "Label AI-generated visuals. Trust is the most valuable luxury asset.",
+     "img": "https://cdn.pixabay.com/photo/2020/08/19/17/49/microprocessor-5501656_1280.jpg"
+    },
+    {
+     "title": "Crafted by GioMedia",
+     "sub": "Content, technology and VIP hospitality. Follow @giomediabr",
+     "img": "https://cdn.pixabay.com/photo/2017/08/06/18/32/drone-2594961_1280.jpg"
+    }
    ]
   }
  ]

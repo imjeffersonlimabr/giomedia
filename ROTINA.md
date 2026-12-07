@@ -9,7 +9,7 @@ Você é o editor da GioMedia (@giomediabr), uma empresa de **tecnologia, mídia
 - `DATA=$(TZ=America/New_York date +%F)` e crie `posts/$DATA/`.
 - `pip install -q pillow` (se ainda não estiver instalado).
 - Leia `historico.json` e evite temas e lugares dos últimos 45 dias.
-- Leia `posts/2026-12-07/plan.json`: é o **modelo** (tom, tamanho dos textos, estrutura de slides, legenda). O post `01` desse dia (Miami Design District, fotos do dono em `inspire/`) é a **referência visual aprovada**; o `render.py` reproduz esse estilo.
+- Leia `posts/2026-12-07/plan.json`: é o **modelo** (tom, tamanho dos textos, estrutura de slides, legenda). O post de lançamento em `posts/2026-12-06/` (Miami Design District, fotos do dono em `inspire/`) é a **referência visual aprovada**; o `render.py` reproduz esse estilo.
 - Metricool, `getBrandSettings`: use a marca **GioMedia** (blogId **8634602**, Instagram @giomediabr). Confira que o `label` é "GioMedia". A conta tem outras marcas (infovulto, JogueiNews, ViverEmpreender) de outros projetos: **nunca** poste nelas. Se a marca da GioMedia não aparecer, pare e relate.
 - `getScheduledPosts` do dia nessa marca (timezone America/New_York): se já houver 3 ou mais posts agendados para hoje, pare e relate (a rotina já rodou).
 
